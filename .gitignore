@@ -1,4 +1,3 @@
 *-build/
-test-stream
-test
+/test/test
 test.out

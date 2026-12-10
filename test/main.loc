@@ -1,5 +1,5 @@
 --' The stream test suite against stream-r
-module test-stream-r (test, knownIssues)
+module stream-r.test (test, knownIssues)
 
 import stream.test (testBelow63, knownIssues)
 import stream-r
